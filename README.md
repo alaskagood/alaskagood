@@ -4,7 +4,16 @@ Construyo herramientas de automatización, experiencias con IA y proyectos inter
 
 Me interesa conectar software con usos concretos: asistentes que viven en dispositivos pequeños, herramientas locales y mundos que se pueden explorar.
 
-## Proyecto destacado
+## Herramientas locales
+
+| Proyecto | Para qué sirve | Estado |
+| --- | --- | --- |
+| [Alaska Relay](https://github.com/alaskagood/alaska-relay) | Cola persistente de webhooks con reintentos e historial de entregas | Versión inicial · Python + SQLite |
+| [Alaska Dupes](https://github.com/alaskagood/alaska-dupes) | Auditoría de archivos idénticos con un informe HTML offline | Versión inicial · Python + SHA-256 |
+
+Ambos incluyen ejemplos, pruebas automatizadas y documentación de sus límites.
+
+## Proyectos interactivos
 
 ### [Mini ayudante](https://github.com/alaskagood/mini-ayudante)
 
